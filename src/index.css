@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* 로또공 입체감 및 스타일링 */
+.lotto-ball {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-weight: 700;
+  box-shadow: inset -2px -3px 6px rgba(0, 0, 0, 0.25), 0 4px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lotto-ball:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: inset -2px -3px 6px rgba(0, 0, 0, 0.3), 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 로또공 색상 범위 지정 */
+/* 1 ~ 10: 노란색 */
+.ball-yellow {
+  background: radial-gradient(circle at 35% 35%, #ffe600, #fbc400);
+  color: #1a1a1a;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+/* 11 ~ 20: 파란색 */
+.ball-blue {
+  background: radial-gradient(circle at 35% 35%, #8ae0ff, #3fa0e6);
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* 21 ~ 30: 빨간색 */
+.ball-red {
+  background: radial-gradient(circle at 35% 35%, #ff9e9e, #e84a4a);
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* 31 ~ 40: 회색 */
+.ball-gray {
+  background: radial-gradient(circle at 35% 35%, #cccccc, #888888);
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* 41 ~ 45: 초록색 */
+.ball-green {
+  background: radial-gradient(circle at 35% 35%, #cde86b, #8ebf22);
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
